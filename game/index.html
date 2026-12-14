@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronda Senja — Night Watch Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <div>
+      <h1>🌇 Ronda Senja</h1>
+      <p class="subtitle">Night Watch Tactics — usir gerombolan Juragan Gelap sebelum malam pekat</p>
+    </div>
+    <div class="header-actions">
+      <span id="roundBadge">Ronde 1</span>
+      <button id="muteBtn" type="button">🔊 Suara</button>
+      <button id="restartBtn" type="button">↻ Ulang</button>
+    </div>
+  </header>
+  <section id="layout">
+    <div id="boardWrap">
+      <canvas id="board" width="800" height="640"></canvas>
+      <div id="banner" hidden></div>
+      <div id="overlay" hidden>
+        <h2 id="overlayTitle"></h2>
+        <p id="overlayText"></p>
+        <button id="overlayBtn" type="button">Main lagi</button>
+      </div>
+    </div>
+    <aside id="panel">
+      <div id="phaseCard">
+        <strong id="phaseLabel">Giliran Regu Ronda</strong>
+        <span id="objective">Kalahkan semua gerombolan (6 musuh)</span>
+      </div>
+      <h3>Urutan giliran</h3>
+      <div id="initiative"></div>
+      <h3>Unit terpilih</h3>
+      <div id="unitCard">Klik unit biru/kuning untuk bergerak. Kotak biru = jangkauan gerak, bingkai merah = target serangan.</div>
+      <div id="preview"></div>
+      <div id="actions">
+        <button id="abilityBtn" type="button" disabled>✨ Kemampuan</button>
+        <button id="waitBtn" type="button" disabled>⏳ Tunggu</button>
+        <button id="endTurnBtn" type="button">▶ Akhiri giliran (E)</button>
+      </div>
+      <h3>Catatan pertempuran</h3>
+      <ol id="log"></ol>
+      <details id="help">
+        <summary>Cara main</summary>
+        <p>Klik unit → klik kotak biru untuk jalan → klik musuh berbingkai merah untuk menyerang.
+        Pohon/rumah memberi <b>cover</b> melawan serangan jarak jauh. Kepung musuh dari dua sisi untuk
+        <b>flank</b> (+akurasi &amp; dmg). Sawah becek menghabiskan 2 langkah. Musuh yang selamat bisa
+        membalas bila kamu dalam jangkauannya.</p>
+        <p>Keyboard: panah = kursor, Enter = pilih/konfirmasi, Tab = unit berikut, E = akhiri giliran, Esc = batal.</p>
+      </details>
+    </aside>
+  </section>
+  <footer>Cover 🌳🏠 • Flank ⚔️ • Sawah = 2 langkah • Jaga Ningsih sang penyembuh — musuh mengincarnya!</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
